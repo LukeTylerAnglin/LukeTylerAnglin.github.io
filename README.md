@@ -1,42 +1,33 @@
-# luketyleranglin.github.io
+# Luke Tyler Anglin
 
-Personal portfolio website of **Luke Tyler Anglin**, an AI Engineer specializing in LLMs, RAG systems, and Cloud Architecture.
+Personal portfolio of Luke Tyler Anglin, a Forward Deployed Engineer on Frontier Agents at Scale AI.
 
-🔗 **Live Site**: [luketyleranglin.github.io](https://luketyleranglin.github.io)
+[Live website](https://luketyleranglin.github.io/)
 
----
+## Work
 
-## About
+The site covers production agents, open-source model deployment, and cloud GPU inference systems, including:
 
-I build intelligent systems that generate clear profit through Reinforcement Learning and Deep Learning solutions. My focus is on deploying AI that drives measurable business value through automation and efficiency.
+- Scale AI: frontier agents, post-trained open-source model hosting, evaluation, and multi-cloud deployment.
+- Adobe: image- and video-diffusion throughput and latency, TensorRT, Triton Inference Server, AWS SageMaker, and enterprise marketing workflows.
+- Elevance Health: medical-record extraction and M&A research automation.
+- EY: client workflow automation and banking data modernization.
+- Tesla: Kafka concurrency and production Go routing systems.
 
-## What's Inside
+The About page includes Luke's career path and personal interests. The Contact page uses the existing Formspree contact form.
 
-This portfolio showcases:
+## Resumes
 
-- **The Mission** – My approach to building profitable AI systems and driving business value
-- **Impact & Projects** – Selected work from Tesla, Adobe, EY, Elevance Health, and UVA Research, including:
-  - EMR AI Extraction (~$2M estimated savings)
-  - M&A Agentic RAG (200+ hours saved per project)
-  - RL-Based Bid Models
-  - Enterprise Workflow Automation (~$4M client savings)
-  - Managed AWS Operations (2.5M tokens/day)
-  - Kafka Parallelism Optimization (~2x throughput)
-  - Distributed Training Infrastructure (55% GPU speedup)
-  - IoT Federated Learning on edge devices
-- **Technical Arsenal** – Expertise in Python, C++, Go, LLMs, PyTorch, Distributed Training, AWS/Azure/GCP, Kubernetes, and more
-- **Personal** – Service dog training, surfing, music, game engines, building, languages
+- [General resume](https://luketyleranglin.github.io/assets/Luke-Anglin-Resume.pdf)
+- [Inference resume](https://luketyleranglin.github.io/assets/Luke-Anglin-Inference-Resume.pdf)
 
-## Credentials
+Both PDFs are hosted directly with the site. The main Resume links open the general version; the homepage also links to the inference version.
 
-- 🎓 B.S. Computer Science – University of Virginia
-- 🌐 CCNA Certified – Cisco Systems
-- 📚 MBA Candidate (In Progress)
+## Publishing
+
+GitHub Pages serves the repository root from `main`. No additional hosting infrastructure is required.
 
 ## Connect
 
-- 🐙 **GitHub**: [github.com/luketyleranglin](https://github.com/luketyleranglin)
-- 💼 **LinkedIn**: [linkedin.com/in/luke-anglin-9910411b5](https://www.linkedin.com/in/luke-anglin-9910411b5/)
-- 📄 **Resume**: [View PDF](https://luketyleranglin.github.io/assets/AIEngineer.pdf)
-
----
+- [GitHub](https://github.com/LukeTylerAnglin)
+- [LinkedIn](https://www.linkedin.com/in/luketyleranglin/)

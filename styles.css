@@ -152,6 +152,8 @@ h2 { font-size: clamp(2.1rem, 6.5vw, 4rem); font-weight: 600; line-height: 1; ma
 
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
+.hero-resume-link { color: var(--soft-ink); margin: 18px 0 0; }
+
 .hero-portrait { aspect-ratio: 0.86; background: #d6d0c4; margin: 0; overflow: hidden; }
 
 .hero-portrait img { display: block; height: 100%; object-fit: cover; object-position: center top; width: 100%; }
