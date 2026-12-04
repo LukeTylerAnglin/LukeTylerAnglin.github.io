@@ -16,12 +16,11 @@ The site covers production agents, open-source model deployment, and cloud GPU i
 
 The About page includes Luke's career path and personal interests. The Contact page uses the existing Formspree contact form.
 
-## Resumes
+## Resume
 
 - [General resume](https://luketyleranglin.github.io/assets/Luke-Anglin-Resume.pdf)
-- [Inference resume](https://luketyleranglin.github.io/assets/Luke-Anglin-Inference-Resume.pdf)
 
-Both PDFs are hosted directly with the site. The main Resume links open the general version; the homepage also links to the inference version.
+The PDF is hosted directly with the site. All Resume links open the general version.
 
 ## Publishing
 
