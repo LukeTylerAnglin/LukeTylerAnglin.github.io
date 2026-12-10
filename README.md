@@ -18,7 +18,7 @@ The About page includes Luke's career path and personal interests. The Contact p
 
 ## Resume
 
-- [General resume](https://luketyleranglin.github.io/assets/Luke-Anglin-Resume.pdf)
+- [General resume](https://luketyleranglin.github.io/assets/AIEngineer.pdf)
 
 The PDF is hosted directly with the site. All Resume links open the general version.
 
